@@ -1,0 +1,26 @@
+{
+  "name": "design-language",
+  "private": true,
+  "type": "module",
+  "description": "Avishake Adhikary's design language: tokens generated from the portfolio, foundations, recipes, templates and agent skills.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "tokens": "node scripts/build-tokens.mjs",
+    "skills-index": "node scripts/skills-index.mjs",
+    "banners": "node scripts/banner.mjs",
+    "og": "node scripts/og.mjs",
+    "repo-meta": "node scripts/repo-meta.mjs",
+    "test": "node --test tests/",
+    "check": "node scripts/check.mjs && node scripts/banner.mjs --check && node scripts/og.mjs --check && node --test tests/"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "fontkit": "^3.1.1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "avishake-kit",
+  "owner": { "name": "Avishake Adhikary", "url": "https://github.com/AvishakeAdhikary" },
+  "plugins": [
+    {
+      "name": "avishake-kit",
+      "source": "./",
+      "description": "Design language skills and conventions for every repo in Avishake Adhikary's ecosystem."
+    }
+  ]
+}

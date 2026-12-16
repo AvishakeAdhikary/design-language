@@ -1,0 +1,260 @@
+{
+  "$comment": "Each repository's identity: README banner text (components/banner.md, rendered by scripts/banner.mjs into .github/banner.svg; `dir` is where a generated repo's files are authored) and the GitHub description, topics and homepage (scripts/repo-meta.mjs). A repo without description/topics keeps what it has on GitHub. Text states what each repo is; no personal facts beyond what its README already says. `og.png` marks a website without its own social card generator: scripts/og.mjs renders .github/og.svg and that PNG (components/opengraph.md).",
+  "repos": [
+    {
+      "repo": "avishakeadhikary.github.io",
+      "kind": "portfolio · design authority",
+      "tagline": "The portfolio of Avishake Adhikary, and the source of the design language every other site follows.",
+      "tags": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind 4",
+        "WebGL"
+      ],
+      "url": "avishakeadhikary.github.io",
+      "description": "Portfolio of Avishake Adhikary, Machine Learning Engineer: a Next.js site that behaves like a model you are running, and the source of the design language.",
+      "topics": [
+        "portfolio",
+        "personal-website",
+        "nextjs",
+        "react",
+        "typescript",
+        "tailwindcss",
+        "webgl",
+        "machine-learning",
+        "design-system",
+        "github-pages"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/"
+    },
+    {
+      "repo": "steam-profile-enhancer",
+      "kind": "tool · steam showcases",
+      "tagline": "A free, local-first suite for making animated Steam profile showcases. Files never leave your browser.",
+      "tags": [
+        "Next.js",
+        "WebGPU",
+        "ffmpeg.wasm",
+        "ONNX Runtime",
+        "Offline"
+      ],
+      "url": "avishakeadhikary.github.io/steam-profile-enhancer"
+    },
+    {
+      "repo": "3D-Portfolio",
+      "kind": "portfolio · 3d sandbox",
+      "tagline": "An interactive, open-world career sandbox: walk or drive between districts built from a real CV.",
+      "tags": [
+        "three.js",
+        "Rapier",
+        "ES modules",
+        "No build step"
+      ],
+      "url": "avishakeadhikary.github.io/3D-Portfolio",
+      "description": "Interactive open-world 3D portfolio: walk or drive between districts built from a real CV. three.js and Rapier physics in vanilla ES modules.",
+      "topics": [
+        "portfolio",
+        "threejs",
+        "rapier",
+        "webgl",
+        "3d",
+        "interactive",
+        "vanilla-javascript",
+        "github-pages"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/3D-Portfolio/",
+      "og": {
+        "png": "og.png"
+      }
+    },
+    {
+      "repo": "Neural-Nexus-Studios",
+      "kind": "studio",
+      "tagline": "An independent, one-person studio: open-source code and the products it ships.",
+      "tags": [
+        "Next.js",
+        "Tailwind 4",
+        "Microsoft Store",
+        "Open source"
+      ],
+      "url": "avishakeadhikary.github.io/Neural-Nexus-Studios",
+      "description": "Neural Nexus Studios: an independent, one-person studio. The website for its open-source projects and Microsoft Store apps.",
+      "topics": [
+        "studio",
+        "nextjs",
+        "tailwindcss",
+        "microsoft-store",
+        "open-source",
+        "github-pages"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/Neural-Nexus-Studios/",
+      "og": {
+        "png": "public/og.png"
+      }
+    },
+    {
+      "repo": "blog",
+      "title": "monolog",
+      "kind": "blog",
+      "tagline": "Research notes on machine learning, AI systems, and the mathematics that make them work.",
+      "tags": [
+        "Next.js 16",
+        "Markdown",
+        "KaTeX",
+        "Mermaid",
+        "Giscus"
+      ],
+      "url": "avishakeadhikary.github.io/blog",
+      "description": "monolog: research notes on machine learning, AI systems and the mathematics behind them. A static Next.js blog with KaTeX, Mermaid and Giscus comments.",
+      "topics": [
+        "blog",
+        "machine-learning",
+        "deep-learning",
+        "nextjs",
+        "markdown",
+        "katex",
+        "mermaid",
+        "giscus",
+        "github-pages"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/blog/"
+    },
+    {
+      "repo": "OS-Portfolio",
+      "kind": "portfolio · desktop os",
+      "tagline": "A desktop-OS-style portfolio: boot it, sign in, and open every app in the browser.",
+      "tags": [
+        "Vue 3",
+        "Pinia",
+        "Vite",
+        "Playwright"
+      ],
+      "url": "avishakeadhikary.github.io/OS-Portfolio",
+      "description": "Desktop-OS-style portfolio in Vue 3: boot and lock screens, a window manager, a file system, a terminal and a music player, all in the browser.",
+      "topics": [
+        "portfolio",
+        "vue",
+        "vue3",
+        "pinia",
+        "vite",
+        "web-os",
+        "desktop-environment",
+        "github-pages"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/OS-Portfolio/",
+      "og": {
+        "png": "public/og.png"
+      }
+    },
+    {
+      "repo": "design-language",
+      "kind": "design system",
+      "tagline": "Tokens, motion, recipes, templates and agent skills, written down from the portfolio.",
+      "tags": [
+        "Tokens",
+        "Motion kit",
+        "Recipes",
+        "Agent skills"
+      ],
+      "url": "avishakeadhikary.github.io/design-language",
+      "description": "A design system written down from the portfolio: tokens, a motion kit, component specs, stack recipes, repository templates and agent skills.",
+      "topics": [
+        "design-system",
+        "design-tokens",
+        "css",
+        "motion",
+        "tailwindcss",
+        "agent-skills",
+        "claude-code"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/design-language/",
+      "og": {
+        "png": "og.png"
+      }
+    },
+    {
+      "repo": "personal-knowledge-base",
+      "kind": "knowledge · private",
+      "tagline": "Canonical facts, a fail-closed publish pipeline, the pkb CLI, an MCP server and the owner's dashboard.",
+      "tags": [
+        "YAML + JSON Schema",
+        "TypeScript",
+        "Workers",
+        "MCP"
+      ],
+      "url": "private repository",
+      "description": "Private Git-backed knowledge base: YAML facts with JSON Schemas, fail-closed publishing, the pkb CLI, an MCP server and an owner-only dashboard.",
+      "topics": [
+        "knowledge-base",
+        "json-schema",
+        "mcp",
+        "cloudflare-workers",
+        "typescript"
+      ]
+    },
+    {
+      "repo": "personal-knowledge-public",
+      "dir": "personal-knowledge-base/public-root",
+      "kind": "knowledge · public api",
+      "tagline": "Approved public facts as a versioned JSON API: generated, schema-checked and leak-scanned.",
+      "tags": [
+        "JSON API v1",
+        "Schemas",
+        "Types",
+        "Sync client"
+      ],
+      "url": "avishakeadhikary.github.io/personal-knowledge-public",
+      "description": "Approved public facts as a versioned JSON API. Generated by a fail-closed publish pipeline; never edited by hand.",
+      "topics": [
+        "json-api",
+        "open-data",
+        "json-schema",
+        "llms-txt",
+        "github-pages"
+      ],
+      "homepage": "https://avishakeadhikary.github.io/personal-knowledge-public/"
+    },
+    {
+      "repo": "career-documents",
+      "kind": "documents · private",
+      "tagline": "Tailored CVs and cover letters from the knowledge graph, where every bullet cites a fact.",
+      "tags": [
+        "Markdown",
+        "HTML",
+        "PDF",
+        "DOCX"
+      ],
+      "url": "private repository",
+      "description": "Tailored CVs and cover letters generated from the knowledge graph, where every bullet cites a fact. Markdown, HTML, PDF and DOCX.",
+      "topics": [
+        "resume",
+        "cv",
+        "cover-letter",
+        "pdf",
+        "docx",
+        "typescript"
+      ]
+    },
+    {
+      "repo": ".github",
+      "kind": "community health",
+      "tagline": "Code of conduct, contributing guide, security policy and issue templates for every repository.",
+      "tags": [
+        "Code of conduct",
+        "Contributing",
+        "Security",
+        "Templates"
+      ],
+      "url": "github.com/AvishakeAdhikary/.github",
+      "description": "Default community health files for every AvishakeAdhikary repository: code of conduct, contributing guide, security policy, support, issue and pull request templates.",
+      "topics": [
+        "community-health",
+        "code-of-conduct",
+        "contributing",
+        "security-policy",
+        "issue-templates"
+      ]
+    }
+  ]
+}

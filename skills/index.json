@@ -1,0 +1,20 @@
+{
+  "format": "dl-skills/1",
+  "skills": [
+    {
+      "name": "apply-design",
+      "path": "apply-design/SKILL.md",
+      "sha256": "01551ca9443342999a4e40d9912378aa52f71439123c44d36791631c4be7ef06"
+    },
+    {
+      "name": "new-site",
+      "path": "new-site/SKILL.md",
+      "sha256": "9e31e457db1a117d510c1a071995bd7e97b2a30777464c1247a4973bd804d68d"
+    },
+    {
+      "name": "use-personal-knowledge",
+      "path": "use-personal-knowledge/SKILL.md",
+      "sha256": "b7132bc496693c02ad12d50f15894018a9a5a430e14e0330730d6b513cd3030b"
+    }
+  ]
+}

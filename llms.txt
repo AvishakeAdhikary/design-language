@@ -1,0 +1,39 @@
+# design-language
+
+> The design language of Avishake Adhikary's sites and tools: dark surfaces, one signal-red
+> accent, JetBrains Mono / Inter / Geist Mono, HUD labels, Full motion by default with quality
+> tiers for low-spec devices. Generated from the portfolio (the authority), never the reverse.
+
+## Spec
+- [DESIGN.md](DESIGN.md): identity and rules on one page
+- [PRINCIPLES.md](PRINCIPLES.md): engineering principles, in priority order
+- [GUIDE.md](GUIDE.md): new repos, existing repos, prompts for AI agents
+- [foundations/color.md](foundations/color.md): color roles and contrast
+- [foundations/type.md](foundations/type.md): fonts and type roles
+- [foundations/shape.md](foundations/shape.md): radius, panels, textures
+- [foundations/motion.md](foundations/motion.md): the motion setting, animation rules and the motion kit
+- [foundations/performance.md](foundations/performance.md): low-spec budgets and tiers
+- [foundations/accessibility.md](foundations/accessibility.md): focus, keyboard, contrast
+- [foundations/responsive.md](foundations/responsive.md): breakpoints and layout checks
+- [components/README.md](components/README.md): buttons, panels, header, dialog, controls, feedback, palette, code and diagrams, README banners, social cards
+- [components/opengraph.md](components/opengraph.md): social cards from SVG, meta tags, the test
+- [divergences.md](divergences.md): recorded per-site differences
+
+## Tokens
+- [tokens/tokens.json](tokens/tokens.json): machine-readable tokens (OKLCH, hex, themes, fonts)
+- [tokens/tokens.css](tokens/tokens.css): CSS variables
+- [tokens/tailwind4-theme.css](tokens/tailwind4-theme.css): Tailwind CSS 4 theme
+
+## Build
+- [recipes/README.md](recipes/README.md): stack recipes and the shared runtime
+- [recipes/shared/loader.js](recipes/shared/loader.js): loading screens that measure real work
+- [recipes/shared/scope.js](recipes/shared/scope.js): release everything a view allocates, once
+- [recipes/shared/motion.css](recipes/shared/motion.css), [recipes/shared/motion.js](recipes/shared/motion.js): every motion primitive (reveal, token streaming, diffusion images, self-drawing strokes, route transitions, loops)
+- [index.html](index.html): live gallery of the tokens and motion
+- [conventions/README.md](conventions/README.md): testing, CI, dependencies, maintenance, funding, SEO, llms.txt, knowledge
+
+## Skills
+- [skills/apply-design/SKILL.md](skills/apply-design/SKILL.md)
+- [skills/new-site/SKILL.md](skills/new-site/SKILL.md)
+- [skills/use-personal-knowledge/SKILL.md](skills/use-personal-knowledge/SKILL.md)
+- [skills/index.json](skills/index.json): skill names and sha256 checksums

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <radialGradient id="g" cx="0.7" cy="0.35" r="0.8">
+      <stop offset="0" stop-color="#3a0b10" />
+      <stop offset="1" stop-color="#080606" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.07" />
+    </pattern>
+  </defs>
+  <rect width="640" height="360" fill="url(#g)" />
+  <rect width="640" height="360" fill="url(#grid)" />
+  <path d="M0 230 C 60 230, 80 120, 140 120 S 220 300, 290 260 S 370 70, 440 110 S 560 240, 640 180" fill="none" stroke="#fb2c36" stroke-width="4" />
+  <path d="M0 250 C 70 250, 100 170, 160 170 S 240 290, 310 270 S 390 120, 460 150 S 570 250, 640 210" fill="none" stroke="#ffa2a2" stroke-opacity="0.55" stroke-width="2" />
+  <circle cx="440" cy="110" r="9" fill="#fb2c36" />
+  <circle cx="440" cy="110" r="22" fill="none" stroke="#fb2c36" stroke-opacity="0.4" />
+  <text x="24" y="40" fill="#aca2a1" font-family="ui-monospace, monospace" font-size="14" letter-spacing="3">// SIGNAL</text>
+</svg>

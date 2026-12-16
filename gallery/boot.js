@@ -1,0 +1,2 @@
+// Generated from recipes/shared/settings.js settingsScript("design-language-settings"); tests/shared.test.mjs checks it.
+try{var d=document.documentElement,s={};try{s=JSON.parse(localStorage.getItem("design-language-settings")||"{}")}catch(e){}var rm=s.motion==="reduced"||(s.motion==="system"&&matchMedia("(prefers-reduced-motion: reduce)").matches);d.dataset.crt=s.crt===false?"off":"on";d.dataset.cursor=s.cursor===false?"off":"on";d.dataset.motion=rm?"reduced":"full";if(s.theme==="phosphor")d.dataset.theme="phosphor";if(!rm)d.classList.add("js")}catch(e){}

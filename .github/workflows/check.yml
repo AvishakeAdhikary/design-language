@@ -1,0 +1,31 @@
+# Gate for every change: token drift, skills, manifests, links, unit tests. Weekly, it also
+# compares the committed tokens with the live portfolio's /design/tokens.json and fails if the
+# authority changed (run `npm run tokens` and commit).
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 4 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run check
+      - name: Tokens match the live authority
+        run: |
+          node scripts/build-tokens.mjs
+          git diff --exit-code -- tokens/ || { echo "::error::the portfolio's tokens changed: run npm run tokens and commit"; exit 1; }

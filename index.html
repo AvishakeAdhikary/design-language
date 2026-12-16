@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en" data-motion="full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>design-language · live gallery</title>
+    <meta name="description" content="The design language in motion: tokens, HUD type, panels and every motion primitive from recipes/shared, running live." />
+    <!-- Social card: og.png, rendered from .github/og.svg by scripts/og.mjs. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="design-language · live gallery" />
+    <meta property="og:description" content="The design language in motion: tokens, HUD type, panels and every motion primitive from recipes/shared, running live." />
+    <meta property="og:url" content="https://avishakeadhikary.github.io/design-language/" />
+    <meta property="og:image" content="https://avishakeadhikary.github.io/design-language/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="design-language: tokens, motion, recipes, templates and agent skills" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="design-language · live gallery" />
+    <meta name="twitter:description" content="The design language in motion: tokens, HUD type, panels and every motion primitive from recipes/shared, running live." />
+    <meta name="twitter:image" content="https://avishakeadhikary.github.io/design-language/og.png" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%23080606'/%3E%3Cpath d='M4 11h8' stroke='%23fb2c36' stroke-width='2'/%3E%3C/svg%3E" />
+    <script src="gallery/boot.js"></script>
+    <link rel="stylesheet" href="tokens/tokens.css" />
+    <link rel="stylesheet" href="recipes/shared/motion.css" />
+    <link rel="stylesheet" href="gallery/gallery.css" />
+    <script type="module" src="gallery/gallery.js"></script>
+  </head>
+  <body>
+    <div class="scanlines crt" aria-hidden="true"></div>
+    <div class="vignette crt" aria-hidden="true"></div>
+    <header class="top">
+      <a class="logo" href="./" aria-label="design-language home"><span class="tilde">~/</span>design-language<span class="caret" aria-hidden="true">_</span></a>
+      <nav aria-label="Gallery sections">
+        <a href="#tokens">tokens</a>
+        <a href="#type">type</a>
+        <a href="#motion">motion</a>
+        <a href="https://github.com/AvishakeAdhikary/design-language">source</a>
+      </nav>
+      <div class="settings" role="group" aria-label="Motion and CRT settings">
+        <label>motion
+          <select id="motion-setting">
+            <option value="full">full</option>
+            <option value="system">system</option>
+            <option value="reduced">reduced</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="crt" checked /> crt</label>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="hud">// live gallery</p>
+        <h1 id="hero-title">Signal red, mono type, motion that never hides content.</h1>
+        <p class="lead" id="hero-lead">Every piece on this page comes from the kit in recipes/shared: tokens.css, motion.css, motion.js, settings.js and ticker.js. No animation library, no framework.</p>
+        <div class="row">
+          <a class="btn btn-primary" href="#motion">See the motion</a>
+          <a class="btn" href="DESIGN.md">Read DESIGN.md</a>
+        </div>
+      </section>
+
+      <section id="tokens" class="section">
+        <p class="hud" data-reveal>// tokens</p>
+        <h2 data-reveal style="--i: 1">Color</h2>
+        <div class="swatches" id="swatches"></div>
+      </section>
+
+      <section id="type" class="section">
+        <p class="hud" data-reveal>// type and surfaces</p>
+        <h2 data-reveal style="--i: 1">Display, body, HUD</h2>
+        <div class="grid">
+          <article class="panel" data-reveal style="--i: 2">
+            <p class="hud">// display · jetbrains mono</p>
+            <p class="display">attention(q, k, v)</p>
+            <p>Body text is Inter. Headings and UI are JetBrains Mono with tight tracking; labels are Geist Mono, uppercase, wide.</p>
+          </article>
+          <article class="panel spotlight" data-reveal style="--i: 3">
+            <p class="hud">// panel · spotlight</p>
+            <p>Panels are a card fill, a 1px border and the 0.75rem radius. Interactive panels follow the pointer with a faint signal light.</p>
+            <button class="btn btn-primary" type="button" id="toast-btn">Show a toast</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="motion" class="section">
+        <p class="hud" data-reveal>// motion · recipes/shared/motion.css + motion.js</p>
+        <h2 data-reveal style="--i: 1">Primitives</h2>
+        <div class="grid">
+          <article class="panel" data-reveal style="--i: 2">
+            <p class="hud">// [data-stream] · token streaming</p>
+            <p class="stream-demo" id="stream">Tokens arrive one at a time, the way a model writes. Screen readers hear the whole sentence once.</p>
+            <button class="btn" type="button" data-replay="stream">Replay</button>
+          </article>
+          <article class="panel" data-reveal style="--i: 3">
+            <p class="hud">// [data-diffuse] · denoise in 12 steps</p>
+            <figure data-diffuse class="diffuse-demo" id="diffuse">
+              <img src="gallery/sample.svg" alt="Abstract signal-red waveform over a dark grid" width="640" height="360" />
+              <figcaption class="diffuse-step" aria-hidden="true"></figcaption>
+            </figure>
+            <button class="btn" type="button" data-replay="diffuse">Replay</button>
+          </article>
+          <article class="panel" data-reveal style="--i: 4">
+            <p class="hud">// [data-drawable] · self-drawing strokes</p>
+            <svg class="chart" id="draw" viewBox="0 0 320 140" role="img" aria-label="A loss curve that falls and settles">
+              <path d="M0 130H320M0 90H320M0 50H320M0 10H320" stroke="var(--border)" fill="none" />
+              <path d="M4 18 C 40 30, 60 70, 96 84 S 160 104, 200 110 S 280 118, 316 120" stroke="var(--signal)" stroke-width="2.2" fill="none" stroke-linejoin="round" />
+              <path d="M4 40 C 50 60, 90 96, 140 104 S 250 116, 316 124" stroke="var(--signal-pale)" stroke-dasharray="3 4" fill="none" />
+            </svg>
+            <button class="btn" type="button" data-replay="draw">Replay</button>
+          </article>
+          <article class="panel" data-reveal style="--i: 5">
+            <p class="hud">// .vt-route · denoise view transition</p>
+            <div class="vt-stage vt-route" id="vt-stage"><p class="display" id="vt-text">view 01</p></div>
+            <button class="btn" type="button" id="vt-btn">Switch view</button>
+          </article>
+          <article class="panel" data-reveal style="--i: 6">
+            <p class="hud">// loops · pause offscreen</p>
+            <div class="loops" id="loops">
+              <span class="ping"><span class="pulse-ring"></span><span class="dot"></span></span>
+              <span class="eqs" aria-hidden="true"><i class="eq" style="--i: 0"></i><i class="eq" style="--i: 1"></i><i class="eq" style="--i: 2"></i><i class="eq" style="--i: 3"></i><i class="eq" style="--i: 4"></i></span>
+              <span class="float-y chip">float-y</span>
+              <span class="drift chip">drift</span>
+            </div>
+            <div class="ticker-wrap" aria-hidden="true"><div class="ticker" id="ticker"></div></div>
+          </article>
+          <article class="panel" data-reveal style="--i: 7">
+            <p class="hud">// ticker.js · one rAF loop, delta time</p>
+            <p class="display tabular" id="fps">— fps</p>
+            <p class="muted">The shared ticker runs at the display's native rate and sleeps when the tab is hidden. Every JS animation subscribes to it.</p>
+            <div class="orbit" aria-hidden="true"><span id="orbiter"></span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <p class="hud" data-reveal>// [data-reveal] · stagger 60 ms</p>
+        <ol class="reveal-list">
+          <li class="panel" data-reveal style="--i: 0">Visible by default; armed only below the fold.</li>
+          <li class="panel" data-reveal style="--i: 1">0.6 s on cubic-bezier(0.2, 0.7, 0.2, 1), 14 px rise.</li>
+          <li class="panel" data-reveal style="--i: 2">A 4 s CSS failsafe shows it even if JavaScript stalls.</li>
+          <li class="panel" data-reveal style="--i: 3">Full by default; Reduced or System only by the visitor's choice.</li>
+        </ol>
+      </section>
+    </main>
+    <footer class="foot hud">design-language · MIT · tokens generated from the portfolio</footer>
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+# Monthly, grouped. maintenance.yml does the real updates within the policy; Dependabot keeps
+# security alerts flowing and catches GitHub Actions updates.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      all: { patterns: ["*"] }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    groups:
+      actions: { patterns: ["*"] }

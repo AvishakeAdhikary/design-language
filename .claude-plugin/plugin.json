@@ -1,0 +1,11 @@
+{
+  "name": "avishake-kit",
+  "version": "1.0.0",
+  "description": "Avishake Adhikary's design language and ecosystem conventions as Claude Code skills: apply-design, new-site, use-personal-knowledge.",
+  "author": {
+    "name": "Avishake Adhikary",
+    "url": "https://github.com/AvishakeAdhikary"
+  },
+  "homepage": "https://github.com/AvishakeAdhikary/design-language",
+  "license": "MIT"
+}

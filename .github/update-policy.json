@@ -1,0 +1,5 @@
+{
+  "node": 24,
+  "gates": ["npm audit --audit-level=low", "npm run check"],
+  "deploy_workflow": "pages.yml"
+}
