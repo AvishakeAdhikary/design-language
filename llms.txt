@@ -18,6 +18,7 @@
 - [components/README.md](components/README.md): buttons, panels, header, dialog, controls, feedback, palette, code and diagrams, README banners, social cards
 - [components/opengraph.md](components/opengraph.md): social cards from SVG, meta tags, the test
 - [divergences.md](divergences.md): recorded per-site differences
+- [ATTRIBUTION.md](ATTRIBUTION.md): license (CC BY 4.0) and the credit line any project using this design language must show
 
 ## Tokens
 - [tokens/tokens.json](tokens/tokens.json): machine-readable tokens (OKLCH, hex, themes, fonts)

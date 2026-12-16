@@ -37,4 +37,7 @@ npm run check     # token drift, skill frontmatter, manifests, links, banners, c
 
 ## License
 
-MIT, see [`LICENSE`](LICENSE).
+[CC BY 4.0](LICENSE): use it in personal and commercial work, change it, share it, **and credit it**
+wherever your work is published or shared (a site footer, an about page, a README). The exact credit
+line, and what the license does not cover (fonts, the owner's name and logos), are in
+[ATTRIBUTION.md](ATTRIBUTION.md). Copies received before this change stay under the previous MIT license.

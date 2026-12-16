@@ -18,6 +18,7 @@ machine-readable form of Avishake Adhikary's design language. `CLAUDE.md` import
 | `templates/` | Canonical copies used by every repo: `ECOSYSTEM.md` (injected into each repo's AGENTS.md), `scripts/maintenance.mjs`, `workflows/maintenance.yml`, `tests/*`, AGENTS/CLAUDE templates, Dependabot, `github/FUNDING.yml` (identical in every repo, conventions/funding.md) |
 | `skills/`, `.claude-plugin/` | Agent skills and the Claude Code plugin/marketplace (plugin root = repo root). `skills/index.json` lists each skill with its sha256; the pkb MCP server fetches skills from this site and refuses any that do not match. After editing a skill run `npm run skills-index` (the check fails otherwise). |
 | `llms.txt` | Index for LLMs |
+| `LICENSE`, `ATTRIBUTION.md` | CC BY 4.0 (official text, unchanged) and the credit line users must show. Keep `package.json` and `.claude-plugin/plugin.json` at `CC-BY-4.0` |
 
 ## Rules
 

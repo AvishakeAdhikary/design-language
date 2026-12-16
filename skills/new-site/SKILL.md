@@ -32,4 +32,6 @@ repository in the design-language repo first; this skill is the short form.
    `llms.txt` per `conventions/llms-txt.md` if the site carries facts.
 7a. Done means the real product works: build, serve under the base path, click through it,
    screenshots at 390 and 1440 px. No stubs or placeholders anywhere.
+7b. Credit: if the project is not Avishake Adhikary's own, show the credit line from
+   `ATTRIBUTION.md` (CC BY 4.0) in the footer or README.
 8. Nothing is committed or pushed without the owner's go.

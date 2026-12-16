@@ -15,6 +15,9 @@ Use one of these:
 - **Any other tool:** point it at [llms.txt](llms.txt) or the raw files on
   `raw.githubusercontent.com/AvishakeAdhikary/design-language/main/`.
 
+**License:** CC BY 4.0. A project that is not Avishake Adhikary's own must show the credit line
+from [ATTRIBUTION.md](ATTRIBUTION.md) (footer or README); agents add it as part of the change.
+
 Clone the repos side by side in one folder. Relative paths such as `../design-language` and
 `../personal-knowledge-public` then work as written, and so do the generators here (banners,
 social cards).

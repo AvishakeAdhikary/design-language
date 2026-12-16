@@ -21,6 +21,8 @@ description: Apply Avishake Adhikary's design language (signal-red dark UI, JetB
    - quality tiers for heavy effects; at most one WebGL context;
    - SVG for icons, logos and diagrams; SVG + CSS animation instead of GIFs; a social card
      (`components/opengraph.md`).
-5. Verify: zero console warnings, AA contrast, keyboard path, low-spec budget, screenshots at
+5. Credit: if the project is not Avishake Adhikary's own, add the credit line from
+   `ATTRIBUTION.md` (CC BY 4.0) to its footer or README.
+6. Verify: zero console warnings, AA contrast, keyboard path, low-spec budget, screenshots at
    390 and 1440 px. Never change the portfolio (`avishakeadhikary.github.io`) design without
    the owner's approval: it is the authority.
