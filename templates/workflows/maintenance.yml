@@ -67,7 +67,7 @@ jobs:
 
       - name: Sync funding links
         id: funding
-        if: inputs.mode == deps || inputs.mode == funding
+        if: inputs.mode == 'deps' || inputs.mode == 'funding'
         run: |
           mkdir -p .github
           curl -fsSL --retry 3 https://raw.githubusercontent.com/AvishakeAdhikary/design-language/main/templates/github/FUNDING.yml -o "$RUNNER_TEMP/FUNDING.yml"
@@ -76,7 +76,7 @@ jobs:
           if [ -n "$(git status --porcelain -- .github/FUNDING.yml)" ]; then echo "changed=true" >> "$GITHUB_OUTPUT"; else echo "changed=false" >> "$GITHUB_OUTPUT"; fi
 
       - name: Ship funding links
-        if: inputs.mode == funding && steps.funding.outputs.changed == true
+        if: inputs.mode == 'funding' && steps.funding.outputs.changed == 'true'
         env:
           BRANCH: ${{ github.event.repository.default_branch }}
         run: |
