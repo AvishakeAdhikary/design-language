@@ -27,5 +27,9 @@ jobs:
       - run: npm run check
       - name: Tokens match the live authority
         run: |
+          # Until the portfolio deploys its /design/tokens.json there is no live authority to
+          # compare with: say so and skip. Any other failure, or a difference, fails the check.
+          code=$(curl -s -o /dev/null -w "%{http_code}" https://avishakeadhikary.github.io/design/tokens.json)
+          if [ "$code" = "404" ]; then echo "::warning::the portfolio does not serve /design/tokens.json yet; live drift check skipped"; exit 0; fi
           node scripts/build-tokens.mjs
           git diff --exit-code -- tokens/ || { echo "::error::the portfolio's tokens changed: run npm run tokens and commit"; exit 1; }
