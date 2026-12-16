@@ -84,6 +84,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add .github/FUNDING.yml
           git commit -m "chore: sync funding links from design-language"
+          git pull -q --rebase origin "$BRANCH"
           git push origin "HEAD:$BRANCH"
 
       - name: Update and run gates
@@ -103,6 +104,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "chore(deps): maintenance update"
+          git pull -q --rebase origin "$BRANCH"
           git push origin "HEAD:$BRANCH"
 
       - name: Open pull request for red update
